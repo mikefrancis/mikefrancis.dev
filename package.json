@@ -6,7 +6,7 @@
   "scripts": {
     "astro": "astro",
     "build": "astro check && astro build",
-    "deploy": "cf deploy",
+    "deploy": "cf deploy --prebuilt",
     "dev": "astro dev",
     "generate-types": "wrangler types",
     "get-env": "bw get item mikefrancis.github.io | jq -r '.notes' > .env",
