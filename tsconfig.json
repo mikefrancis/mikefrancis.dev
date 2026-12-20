@@ -3,5 +3,9 @@
   "compilerOptions": {
     "jsx": "preserve",
     "jsxImportSource": "@solidjs/web"
-  }
+  },
+  "include": [
+    "./worker-configuration.d.ts",
+    "./.cloudflare/types/index.d.ts"
+  ]
 }

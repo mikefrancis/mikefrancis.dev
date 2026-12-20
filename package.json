@@ -1,21 +1,23 @@
 {
   "name": "mikefrancis.github.io",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
     "astro": "astro",
     "build": "astro check && astro build",
+    "deploy": "cf deploy",
     "dev": "astro dev",
+    "generate-types": "wrangler types",
     "get-env": "bw get item mikefrancis.github.io | jq -r '.notes' > .env",
     "preview": "astro preview",
     "start": "astro dev"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/solid-js": "^8.0.1",
-    "@astrojs/vercel": "^12.0.2",
     "@fontsource-variable/dm-sans": "^5.3.1",
     "@solidjs/web": "^2.0.5",
     "@tailwindcss/typography": "^0.5.20",
@@ -28,5 +30,9 @@
     "solid-js": "^2.0.5",
     "tailwindcss": "^4.0.0",
     "typescript": "^6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "cf": "^1.2.0"
   }
 }
