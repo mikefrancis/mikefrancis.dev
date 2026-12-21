@@ -1,10 +1,5 @@
 import { bindings, defineConfig } from "cf/config";
 
-/**
- * Secret-like files were detected but not read or migrated: .env.example. Only `secrets.required` entries are migrated.
- * @see https://developers.cloudflare.com/workers/configuration/secrets/
- */
-
 export default defineConfig({
 	worker: {
 		name: "mikefrancis-dev",
@@ -18,6 +13,8 @@ export default defineConfig({
 		},
 		env: {
 			ASSETS: bindings.assets(),
+			KV_REST_API_URL: bindings.secret(),
+			KV_REST_API_TOKEN: bindings.secret(),
 		},
 	},
 });
