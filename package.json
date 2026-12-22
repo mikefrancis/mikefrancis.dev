@@ -33,7 +33,6 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0",
-    "cf": "^1.2.0",
-    "wrangler": "^4.176.0"
+    "cf": "^1.2.0"
   }
 }

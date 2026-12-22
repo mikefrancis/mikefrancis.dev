@@ -1,11 +1,12 @@
 import { Redis } from "@upstash/redis";
+import { env } from 'cloudflare:workers';
 import { type APIContext } from "astro";
 
 export const prerender = false;
 
 const kv = new Redis({
-  url: import.meta.env.KV_REST_API_URL,
-  token: import.meta.env.KV_REST_API_TOKEN!,
+  url: env.KV_REST_API_URL,
+  token: env.KV_REST_API_TOKEN!,
 });
 
 export async function GET({ params }: APIContext) {
