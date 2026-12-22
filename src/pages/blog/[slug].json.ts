@@ -5,8 +5,8 @@ import { type APIContext } from "astro";
 export const prerender = false;
 
 const kv = new Redis({
-  url: env.KV_REST_API_URL,
-  token: env.KV_REST_API_TOKEN!,
+  url: env.REDIS_REST_API_URL,
+  token: env.REDIS_REST_API_TOKEN!,
 });
 
 export async function GET({ params }: APIContext) {

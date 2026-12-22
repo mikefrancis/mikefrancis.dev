@@ -11,6 +11,7 @@ export default defineConfig({
   },
   output: "static",
   adapter: cloudflare(),
+  session: false,
   integrations: [solidJs()],
   vite: {
     plugins: [tailwindcss()],

@@ -13,8 +13,8 @@ export default defineConfig({
 		},
 		env: {
 			ASSETS: bindings.assets(),
-			KV_REST_API_URL: bindings.secret(),
-			KV_REST_API_TOKEN: bindings.secret(),
+			REDIS_REST_API_URL: bindings.secret(),
+			REDIS_REST_API_TOKEN: bindings.secret(),
 		},
 	},
 });
